@@ -1,6 +1,5 @@
-# FastAPI\_wlp
-
-조정지수위예측, Python, FastAPI
+# Soltech_FastAPI_RealTimeGIOS_WLP
+솔텍시스템-한국수자원공사 RealTimeGIOS 조정지수위예측 AI 연계 API Server, Python, FastAPI
 
 pip install numpy pandas matplotlib scikit-learn tensorflow lightgbm
 
