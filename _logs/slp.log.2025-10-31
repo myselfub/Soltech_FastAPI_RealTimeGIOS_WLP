@@ -1,0 +1,16 @@
+[2025-10-31 13:33:10,725-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-31 13:33:11,589-INFO] >> [utils.wlp.WLP.historian_init] Historian 초기화 완료
+[2025-10-31 13:33:12,947-INFO] >> [utils.wlp.WLP.database_init] Database 초기화 완료
+[2025-10-31 13:33:13,347-INFO] >> [utils.wlp.WLP.model_init] Model 초기화 완료
+[2025-10-31 13:33:13,347-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-31 13:33:29,917-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-31 13:33:29,949-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-31 13:33:29,978-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-31 13:33:29,979-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-31 13:33:31,338-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-31 13:34:27,872-INFO] >> [lifespan.py.lifespan] 서버 종료중.

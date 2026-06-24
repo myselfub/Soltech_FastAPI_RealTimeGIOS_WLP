@@ -1,0 +1,473 @@
+[2025-10-24 09:39:49,542-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:40:34,622-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:40:48,925-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:41:10,106-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:41:24,693-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:47:25,526-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:48:45,833-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:49:57,857-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:50:11,608-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:52:29,597-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:52:44,119-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 09:57:14,776-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 09:57:30,056-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:00:04,890-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:00:19,989-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:00:31,870-ERROR] >> [utils.wlp.WLP.predict] dam_cd: None, from_date: 2025-01-01 00:00:00 or to_date: 2025-01-02 00:00:00 is None
+[2025-10-24 10:01:29,638-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:01:43,392-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:01:45,782-ERROR] >> [utils.wlp.WLP.predict] dam_cd: None, from_date: 2025-01-01 00:00:00 or to_date: 2025-01-02 00:00:00 is None
+[2025-10-24 10:02:56,984-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:03:10,926-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:03:14,687-ERROR] >> [utils.wlp.WLP.predict] dam_cd: None, from_date: 2025-01-01 00:00:00 or to_date: 2025-01-02 00:00:00 is None
+[2025-10-24 10:03:35,937-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:03:49,655-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:04:14,711-ERROR] >> [utils.wlp.WLP.predict] dam_cd: None, from_date: 2025-01-01 00:00:00 or to_date: 2025-01-02 00:00:00 is None
+[2025-10-24 10:08:59,498-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:09:13,767-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:09:15,562-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:09:15,619-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:09:15,648-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:09:15,649-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:09:15,649-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:10:58,096-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:11:12,133-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:11:40,317-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:11:40,322-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:11:40,332-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:11:40,333-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:11:40,333-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:12:43,572-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:12:59,373-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:13:03,682-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:13:03,688-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:13:03,698-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:13:03,699-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:13:03,699-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:13:04,029-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:13:04,286-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:13:04,559-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:14:56,797-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:15:10,717-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:15:15,306-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:15:15,311-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:15:15,321-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:15:15,322-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:15:15,322-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:15:15,633-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:15:15,900-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:15:16,183-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:15:55,696-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:16:12,003-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:16:16,329-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:16:16,335-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:16:16,353-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:16:16,354-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:16:16,354-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:16:16,688-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:16:16,954-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:16:17,241-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:18:54,575-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 10:19:11,081-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 10:19:27,284-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 10:19:27,289-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 10:19:27,301-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 10:19:27,301-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 10:19:27,302-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:19:27,603-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:19:27,867-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:19:28,241-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 10:40:35,462-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 11:01:27,771-INFO] >> 1 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:00:00', '23.17', '11.751', '28.516');
+[2025-10-24 11:01:27,845-INFO] >> 2 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:10:00', '23.198', '11.759', '28.537');
+[2025-10-24 11:01:27,871-INFO] >> 3 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:20:00', '23.228', '11.747', '28.505');
+[2025-10-24 11:01:27,905-INFO] >> 4 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:30:00', '23.472', '11.73', '28.495');
+[2025-10-24 11:01:27,938-INFO] >> 5 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:40:00', '23.458', '11.753', '28.4867');
+[2025-10-24 11:01:27,972-INFO] >> 6 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 00:50:00', '23.416', '11.761', '28.46');
+[2025-10-24 11:01:28,022-INFO] >> 7 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:00:00', '23.433', '11.689', '28.46');
+[2025-10-24 11:01:28,052-INFO] >> 8 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:10:00', '23.397', '10.945', '28.43');
+[2025-10-24 11:01:29,818-INFO] >> 9 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:20:00', '23.384', '10.947', '28.43');
+[2025-10-24 11:01:29,844-INFO] >> 10 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:30:00', '23.359', '10.938', '28.4067');
+[2025-10-24 11:01:29,857-INFO] >> 11 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:40:00', '23.321', '10.969', '28.39');
+[2025-10-24 11:01:29,883-INFO] >> 12 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 01:50:00', '23.331', '10.989', '28.3867');
+[2025-10-24 11:01:29,900-INFO] >> 13 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:00:00', '23.309', '10.963', '28.354');
+[2025-10-24 11:01:29,931-INFO] >> 14 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:10:00', '23.781', '10.903', '28.357');
+[2025-10-24 11:01:29,962-INFO] >> 15 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:20:00', '24.065', '10.848', '28.3257');
+[2025-10-24 11:01:29,990-INFO] >> 16 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:30:00', '24.047', '10.867', '28.32');
+[2025-10-24 11:01:30,013-INFO] >> 17 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:40:00', '24.031', '10.893', '28.306');
+[2025-10-24 11:01:30,032-INFO] >> 18 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 02:50:00', '24.021', '10.887', '28.282');
+[2025-10-24 11:01:30,053-INFO] >> 19 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:00:00', '24.01', '10.839', '28.28');
+[2025-10-24 11:01:30,080-INFO] >> 20 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:10:00', '23.812', '10.593', '28.255');
+[2025-10-24 11:01:30,107-INFO] >> 21 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:20:00', '23.621', '10.616', '28.248');
+[2025-10-24 11:01:30,141-INFO] >> 22 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:30:00', '23.616', '10.67', '28.23');
+[2025-10-24 11:01:30,159-INFO] >> 23 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:40:00', '23.595', '10.672', '28.213');
+[2025-10-24 11:01:30,255-INFO] >> 24 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 03:50:00', '23.581', '10.566', '28.21');
+[2025-10-24 11:01:30,471-INFO] >> 25 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:00:00', '23.543', '10.617', '28.19');
+[2025-10-24 11:01:30,482-INFO] >> 26 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:10:00', '23.024', '10.957', '28.185');
+[2025-10-24 11:01:30,522-INFO] >> 27 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:20:00', '22.218', '10.934', '28.1643');
+[2025-10-24 11:01:30,560-INFO] >> 28 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:30:00', '22.213', '10.914', '28.148');
+[2025-10-24 11:01:30,588-INFO] >> 29 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:40:00', '22.209', '10.943', '28.14');
+[2025-10-24 11:01:30,651-INFO] >> 30 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 04:50:00', '22.184', '10.964', '28.12');
+[2025-10-24 11:01:30,674-INFO] >> 31 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:00:00', '22.162', '10.938', '28.116');
+[2025-10-24 11:01:30,699-INFO] >> 32 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:10:00', '21.779', '10.688', '28.0957');
+[2025-10-24 11:01:30,724-INFO] >> 33 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:20:00', '21.226', '10.676', '28.08');
+[2025-10-24 11:01:30,749-INFO] >> 34 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:30:00', '21.213', '10.68', '28.07');
+[2025-10-24 11:01:30,771-INFO] >> 35 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:40:00', '21.197', '10.679', '28.053');
+[2025-10-24 11:01:30,798-INFO] >> 36 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 05:50:00', '21.188', '10.693', '28.048');
+[2025-10-24 11:01:30,836-INFO] >> 37 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:00:00', '21.179', '10.724', '28.03');
+[2025-10-24 11:01:30,858-INFO] >> 38 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:10:00', '21.16', '10.96', '28.02');
+[2025-10-24 11:01:30,878-INFO] >> 39 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:20:00', '21.133', '10.972', '28.01');
+[2025-10-24 11:01:30,923-INFO] >> 40 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:30:00', '21.114', '10.977', '27.991');
+[2025-10-24 11:01:30,946-INFO] >> 41 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:40:00', '21.083', '10.935', '27.987');
+[2025-10-24 11:01:30,975-INFO] >> 42 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 06:50:00', '21.076', '10.92', '27.97');
+[2025-10-24 11:01:31,002-INFO] >> 43 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:00:00', '21.093', '11.031', '27.95');
+[2025-10-24 11:01:31,026-INFO] >> 44 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:10:00', '20.652', '11.159', '27.94');
+[2025-10-24 11:01:31,053-INFO] >> 45 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:20:00', '20.999', '11.165', '27.92');
+[2025-10-24 11:01:31,091-INFO] >> 46 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:30:00', '21.004', '11.164', '27.91');
+[2025-10-24 11:01:31,128-INFO] >> 47 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:40:00', '20.977', '11.158', '27.89');
+[2025-10-24 11:01:31,168-INFO] >> 48 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 07:50:00', '20.964', '11.165', '27.88');
+[2025-10-24 11:01:31,192-INFO] >> 49 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:00:00', '20.94', '11.197', '27.87');
+[2025-10-24 11:01:31,222-INFO] >> 50 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:10:00', '21.397', '11.465', '27.85');
+[2025-10-24 11:01:31,256-INFO] >> 51 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:20:00', '22.037', '11.465', '27.838');
+[2025-10-24 11:01:31,282-INFO] >> 52 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:30:00', '22.023', '11.465', '27.82');
+[2025-10-24 11:01:31,305-INFO] >> 53 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:40:00', '22.013', '11.466', '27.803');
+[2025-10-24 11:01:31,341-INFO] >> 54 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 08:50:00', '22.015', '11.491', '27.795');
+[2025-10-24 11:01:31,396-INFO] >> 55 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:00:00', '21.98', '11.527', '27.775');
+[2025-10-24 11:01:31,430-INFO] >> 56 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:10:00', '21.928', '112.179', '27.761');
+[2025-10-24 11:01:31,471-INFO] >> 57 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:20:00', '22.038', '122.072', '27.8788');
+[2025-10-24 11:01:31,543-INFO] >> 58 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:30:00', '22.085', '122.462', '27.9186');
+[2025-10-24 11:01:31,587-INFO] >> 59 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:40:00', '22.137', '122.77', '27.9514');
+[2025-10-24 11:01:31,631-INFO] >> 60 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 09:50:00', '22.236', '122.725', '28.0525');
+[2025-10-24 11:01:31,671-INFO] >> 61 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:00:00', '22.283', '122.76', '28.082');
+[2025-10-24 11:01:31,722-INFO] >> 62 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:10:00', '22.409', '122.813', '28.1483');
+[2025-10-24 11:01:31,755-INFO] >> 63 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:20:00', '22.494', '122.872', '28.216');
+[2025-10-24 11:01:31,785-INFO] >> 64 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:30:00', '22.567', '123.154', '28.2614');
+[2025-10-24 11:01:31,813-INFO] >> 65 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:40:00', '22.63', '123.19', '28.33');
+[2025-10-24 11:01:31,847-INFO] >> 66 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 10:50:00', '22.68', '123.176', '28.3814');
+[2025-10-24 11:01:31,886-INFO] >> 67 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:00:00', '22.742', '117.03', '28.4443');
+[2025-10-24 11:01:31,908-INFO] >> 68 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:10:00', '22.848', '11.532', '28.5');
+[2025-10-24 11:01:31,938-INFO] >> 69 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:20:00', '22.769', '11.536', '28.4088');
+[2025-10-24 11:01:31,961-INFO] >> 70 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:30:00', '22.822', '11.549', '28.4443');
+[2025-10-24 11:01:31,998-INFO] >> 71 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:40:00', '22.811', '11.524', '28.4188');
+[2025-10-24 11:01:32,019-INFO] >> 72 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 11:50:00', '22.749', '11.552', '28.39');
+[2025-10-24 11:01:32,054-INFO] >> 73 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:00:00', '22.789', '11.566', '28.41');
+[2025-10-24 11:01:32,088-INFO] >> 74 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:10:00', '22.814', '11.801', '28.3517');
+[2025-10-24 11:01:32,128-INFO] >> 75 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:20:00', '22.939', '11.764', '28.38');
+[2025-10-24 11:01:32,154-INFO] >> 76 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:30:00', '22.884', '11.76', '28.3314');
+[2025-10-24 11:01:32,187-INFO] >> 77 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:40:00', '22.883', '11.758', '28.3167');
+[2025-10-24 11:01:32,279-INFO] >> 78 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 12:50:00', '22.86', '11.782', '28.3183');
+[2025-10-24 11:01:32,397-INFO] >> 79 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:00:00', '22.803', '11.762', '28.278');
+[2025-10-24 11:01:32,504-INFO] >> 80 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:10:00', '23.461', '11.493', '28.293');
+[2025-10-24 11:01:32,524-INFO] >> 81 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:20:00', '24.023', '11.49', '28.26');
+[2025-10-24 11:01:32,568-INFO] >> 82 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:30:00', '24.041', '11.486', '28.25');
+[2025-10-24 11:01:32,612-INFO] >> 83 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:40:00', '24.009', '11.471', '28.236');
+[2025-10-24 11:01:32,625-INFO] >> 84 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 13:50:00', '24.008', '11.481', '28.208');
+[2025-10-24 11:01:32,641-INFO] >> 85 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:00:00', '24.012', '11.468', '28.21');
+[2025-10-24 11:01:32,659-INFO] >> 86 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:10:00', '23.957', '11.452', '28.1833');
+[2025-10-24 11:01:32,676-INFO] >> 87 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:20:00', '23.939', '11.445', '28.174');
+[2025-10-24 11:01:32,696-INFO] >> 88 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:30:00', '23.911', '11.443', '28.1567');
+[2025-10-24 11:01:32,716-INFO] >> 89 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:40:00', '23.896', '11.382', '28.134');
+[2025-10-24 11:01:32,730-INFO] >> 90 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 14:50:00', '23.881', '11.356', '28.13');
+[2025-10-24 11:01:32,745-INFO] >> 91 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:00:00', '23.851', '11.296', '28.1');
+[2025-10-24 11:01:32,759-INFO] >> 92 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:10:00', '23.164', '11.054', '28.1');
+[2025-10-24 11:01:32,772-INFO] >> 93 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:20:00', '22.683', '11.096', '28.0867');
+[2025-10-24 11:01:32,786-INFO] >> 94 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:30:00', '22.671', '11.098', '28.063');
+[2025-10-24 11:01:32,813-INFO] >> 95 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:40:00', '22.66', '11.102', '28.065');
+[2025-10-24 11:01:32,834-INFO] >> 96 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 15:50:00', '22.633', '11.12', '28.04');
+[2025-10-24 11:01:32,856-INFO] >> 97 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:00:00', '22.63', '11.066', '28.03');
+[2025-10-24 11:01:32,881-INFO] >> 98 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:10:00', '22.458', '10.88', '28.0167');
+[2025-10-24 11:01:32,901-INFO] >> 99 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:20:00', '22.218', '10.904', '27.99');
+[2025-10-24 11:01:32,915-INFO] >> 100 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:30:00', '22.195', '10.909', '27.99');
+[2025-10-24 11:01:32,932-INFO] >> 101 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:40:00', '22.178', '10.881', '27.965');
+[2025-10-24 11:01:32,951-INFO] >> 102 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 16:50:00', '22.176', '10.919', '27.959');
+[2025-10-24 11:01:32,966-INFO] >> 103 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:00:00', '22.132', '10.878', '27.946');
+[2025-10-24 11:01:32,980-INFO] >> 104 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:10:00', '22.105', '10.652', '27.921');
+[2025-10-24 11:01:32,995-INFO] >> 105 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:20:00', '22.075', '10.679', '27.917');
+[2025-10-24 11:01:33,021-INFO] >> 106 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:30:00', '22.066', '10.644', '27.89');
+[2025-10-24 11:01:33,038-INFO] >> 107 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:40:00', '22.077', '10.647', '27.88');
+[2025-10-24 11:01:33,056-INFO] >> 108 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 17:50:00', '22.045', '10.625', '27.8657');
+[2025-10-24 11:01:33,080-INFO] >> 109 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:00:00', '22.017', '10.651', '27.845');
+[2025-10-24 11:01:33,099-INFO] >> 110 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:10:00', '21.983', '10.916', '27.838');
+[2025-10-24 11:01:33,117-INFO] >> 111 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:20:00', '21.958', '10.898', '27.82');
+[2025-10-24 11:01:33,133-INFO] >> 112 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:30:00', '21.939', '10.907', '27.807');
+[2025-10-24 11:01:33,150-INFO] >> 113 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:40:00', '21.918', '10.934', '27.8');
+[2025-10-24 11:01:33,166-INFO] >> 114 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 18:50:00', '21.895', '10.966', '27.774');
+[2025-10-24 11:01:33,222-INFO] >> 115 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:00:00', '21.864', '10.923', '27.768');
+[2025-10-24 11:01:33,261-INFO] >> 116 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:10:00', '21.832', '10.668', '27.75');
+[2025-10-24 11:01:33,288-INFO] >> 117 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:20:00', '21.816', '10.66', '27.8663');
+[2025-10-24 11:01:33,331-INFO] >> 118 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:30:00', '21.816', '10.639', '27.9086');
+[2025-10-24 11:01:33,378-INFO] >> 119 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:40:00', '21.944', '65.84', '27.9433');
+[2025-10-24 11:01:33,410-INFO] >> 120 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 19:50:00', '22.171', '121.242', '28.04');
+[2025-10-24 11:01:33,444-INFO] >> 121 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:00:00', '22.205', '121.506', '28.07');
+[2025-10-24 11:01:33,472-INFO] >> 122 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:10:00', '22.322', '121.914', '28.1414');
+[2025-10-24 11:01:33,505-INFO] >> 123 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:20:00', '22.394', '121.611', '28.2');
+[2025-10-24 11:01:33,537-INFO] >> 124 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:30:00', '22.44', '122.114', '28.255');
+[2025-10-24 11:01:33,564-INFO] >> 125 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:40:00', '22.531', '122.236', '28.3229');
+[2025-10-24 11:01:33,588-INFO] >> 126 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 20:50:00', '22.595', '122.328', '28.3671');
+[2025-10-24 11:01:33,614-INFO] >> 127 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:00:00', '22.672', '122.501', '28.4343');
+[2025-10-24 11:01:33,647-INFO] >> 128 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:10:00', '22.817', '122.832', '28.49');
+[2025-10-24 11:01:33,680-INFO] >> 129 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:20:00', '22.884', '122.928', '28.5438');
+[2025-10-24 11:01:33,714-INFO] >> 130 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:30:00', '22.984', '123.042', '28.605');
+[2025-10-24 11:01:33,742-INFO] >> 131 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:40:00', '23.015', '119.211', '28.6517');
+[2025-10-24 11:01:33,770-INFO] >> 132 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 21:50:00', '23.092', '11.26', '28.7157');
+[2025-10-24 11:01:33,812-INFO] >> 133 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:00:00', '23.053', '11.293', '28.6213');
+[2025-10-24 11:01:33,856-INFO] >> 134 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:10:00', '23.641', '11.548', '28.6643');
+[2025-10-24 11:01:33,894-INFO] >> 135 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:20:00', '23.658', '11.557', '28.6317');
+[2025-10-24 11:01:33,916-INFO] >> 136 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:30:00', '23.618', '11.533', '28.6057');
+[2025-10-24 11:01:33,947-INFO] >> 137 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:40:00', '23.65', '11.486', '28.6229');
+[2025-10-24 11:01:33,978-INFO] >> 138 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 22:50:00', '23.589', '11.536', '28.562');
+[2025-10-24 11:01:34,006-INFO] >> 139 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:00:00', '23.631', '11.505', '28.5929');
+[2025-10-24 11:01:34,031-INFO] >> 140 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:10:00', '23.563', '11.473', '28.5433');
+[2025-10-24 11:01:34,066-INFO] >> 141 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:20:00', '23.435', '11.453', '28.5471');
+[2025-10-24 11:01:34,100-INFO] >> 142 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:30:00', '23.384', '11.434', '28.54');
+[2025-10-24 11:01:34,168-INFO] >> 143 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:40:00', '23.383', '11.442', '28.502');
+[2025-10-24 11:01:34,197-INFO] >> 144 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-01 23:50:00', '23.411', '11.447', '28.514');
+[2025-10-24 11:01:34,222-INFO] >> 145 lines, Execute Query: INSERT INTO RGIOS.TEST (DATETIME, LW_TDQTY, UP_TDQTY, LW_RWL) VALUES ('2025-01-02 00:00:00', '23.321', '11.431', '28.468');
+[2025-10-24 11:06:19,398-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 11:06:21,744-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작 완료.
+[2025-10-24 11:06:26,972-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:06:26,988-INFO] >> 0 lines, Execute Query: SELECT0:0
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00'
+[2025-10-24 11:06:27,018-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:06:27,019-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:06:27,020-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:27,515-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:27,810-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:28,133-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:47,266-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:06:47,274-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:06:47,283-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:06:47,284-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:06:47,284-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:47,359-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:47,428-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:47,499-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:56,338-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:06:56,463-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:06:56,470-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:06:56,471-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:06:56,471-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:56,536-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:56,603-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:06:56,668-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:09:11,477-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 11:10:08,193-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작중.
+[2025-10-24 11:10:10,106-INFO] >> [lifespan.py.lifespan.lifespan] 서버 시작 완료.
+[2025-10-24 11:22:40,813-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:22:40,825-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:22:40,846-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:22:40,847-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:22:40,847-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:22:41,175-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:22:41,428-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:22:41,669-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:24:59,815-INFO] >> [lifespan.py.lifespan.lifespan] 서버 종료중.
+[2025-10-24 11:25:15,975-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-24 11:25:17,618-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-24 11:25:20,969-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:25:20,978-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:25:20,992-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:25:20,992-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:25:20,993-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:25:21,335-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:25:21,605-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:25:21,899-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:26:55,685-INFO] >> [lifespan.py.lifespan] 서버 종료중.
+[2025-10-24 11:27:10,925-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-24 11:27:12,366-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-24 11:27:18,964-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:27:18,973-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:27:18,981-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:27:18,982-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:27:18,983-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:27:19,277-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:27:19,531-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:27:19,814-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:29:46,745-INFO] >> [lifespan.py.lifespan] 서버 종료중.
+[2025-10-24 11:30:02,274-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-24 11:30:03,813-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-24 11:30:07,185-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:30:07,194-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:30:07,206-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:30:07,207-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:30:07,208-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:30:07,537-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:30:07,809-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:30:08,100-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:30:43,523-INFO] >> [lifespan.py.lifespan] 서버 종료중.
+[2025-10-24 11:30:59,656-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-24 11:31:01,295-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-24 11:31:45,193-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 11:31:45,203-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 11:31:45,214-INFO] >> [utils.wlp.WLP.__data_preprocessing] 데이터 전처리 완료
+[2025-10-24 11:31:45,216-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 11:31:45,216-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:31:45,514-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:31:45,778-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 11:31:46,035-INFO] >> [utils.wlp.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-24 14:30:02,800-INFO] >> [lifespan.py.lifespan] 서버 종료중.
+[2025-10-24 14:30:21,343-INFO] >> [lifespan.py.lifespan] 서버 시작중.
+[2025-10-24 14:30:21,563-INFO] >> [utils.wlp.WLP.historian_init] Historian 초기화 완료
+[2025-10-24 14:30:22,682-INFO] >> [utils.wlp.WLP.database_init] Database 초기화 완료
+[2025-10-24 14:30:23,056-INFO] >> [utils.wlp.WLP.model_init] Model 초기화 완료
+[2025-10-24 14:30:23,056-INFO] >> [lifespan.py.lifespan] 서버 시작 완료.
+[2025-10-24 14:30:33,627-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:30:33,655-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:30:33,682-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:30:33,683-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:30:34,827-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:00,395-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:00,407-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:00,415-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:00,416-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:00,673-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:00,808-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:00,817-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:00,825-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:00,826-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:01,079-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:01,165-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:01,175-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:01,183-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:01,184-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:01,459-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:02,212-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:02,221-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:02,229-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:02,229-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:02,493-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:25,799-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:25,808-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:25,815-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:25,815-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:26,084-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:26,676-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:26,687-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:26,695-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:26,696-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:26,963-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:27,911-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:27,921-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:27,930-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:27,931-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:28,191-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 14:31:36,835-INFO] >> [utils.wlp.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-24 14:31:36,843-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-24 14:31:36,850-INFO] >> [utils.wlp.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-24 14:31:36,852-INFO] >> [utils.wlp.WLP.data_n11n] 정규화 완료
+[2025-10-24 14:31:37,112-INFO] >> [utils.wlp.WLP.predict] 예측 완료
+[2025-10-24 17:41:03,751-INFO] >> [lifespan.py.lifespan] 서버 종료중.

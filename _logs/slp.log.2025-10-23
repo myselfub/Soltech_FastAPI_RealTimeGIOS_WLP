@@ -1,0 +1,135 @@
+[2025-10-23 16:29:47,421-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:30:22,691-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:41:00,045-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:46:16,174-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:48:33,141-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:52:22,600-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 16:54:47,092-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:11:08,406-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:13:18,196-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:13:36,491-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:14:39,936-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:15:34,816-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:20:13,364-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:20:33,144-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:25:03,460-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:26:39,062-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:38:28,661-INFO] >> [__main__.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-23 17:38:28,670-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:38:28,696-INFO] >> [__main__.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-23 17:38:28,697-INFO] >> [__main__.WLP.data_n11n] 정규화 완료
+[2025-10-23 17:38:28,697-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:38:29,208-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:38:29,477-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:38:29,732-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:39:54,618-INFO] >> [__main__.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-23 17:39:54,622-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:39:54,633-INFO] >> [__main__.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-23 17:39:54,633-INFO] >> [__main__.WLP.data_n11n] 정규화 완료
+[2025-10-23 17:39:54,633-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:39:55,034-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:39:55,280-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:39:55,529-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:46:54,678-INFO] >> [__main__.WLP.create_time_range] 시간 생성 완료: 2025-01-01 00:00:00 ~ 2025-01-02 00:00:00, interval: 600s
+[2025-10-23 17:46:54,686-INFO] >> 0 lines, Execute Query: SELECT
+                datetime, up_tdqty, lw_tdqty, lw_rwl
+            FROM
+                RGIOS.TEST
+            WHERE
+                datetime >= '2025-01-01 00:00:00' AND datetime < '2025-01-02 00:00:00'
+[2025-10-23 17:46:54,708-INFO] >> [__main__.WLP.data_preprocessing] 데이터 전처리 완료
+[2025-10-23 17:46:54,709-INFO] >> [__main__.WLP.data_n11n] 정규화 완료
+[2025-10-23 17:46:54,709-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:46:55,288-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:46:55,527-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
+[2025-10-23 17:46:55,773-INFO] >> [__main__.WLP.predict] 입력 윈도우: (1, 144, 11)
